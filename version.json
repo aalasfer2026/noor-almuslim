@@ -1,6 +1,6 @@
 {
-  "version": "1.1.2",
-  "build": 15,
+  "version": "1.1.3",
+  "build": 16,
   "url": "https://raw.githubusercontent.com/aalasfer2026/noor-almuslim/main/Noor-AlMuslim.apk",
-  "notes": "مكتبة الكتب: صحيح البخاري وصحيح مسلم وسنن أبي داود ومختارات فتاوى ابن تيمية أوفلاين"
+  "notes": "إصلاح قطع الذكر الصوتي على الموبايلات التانية: التشغيل في خدمة أمامية لحد نهاية الجملة"
 }
